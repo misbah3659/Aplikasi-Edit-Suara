@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Merdu Studio</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_library">Koleksi</string>
+    <string name="hero_title">Sulap Suara Biasa Jadi Merdu</string>
+    <string name="hero_subtitle">Rekam langsung atau impor audio, lalu poles dengan koreksi nada, equalizer vokal, dan gema studio.</string>
+    <string name="action_record">Rekam Suara</string>
+    <string name="action_import">Impor Audio</string>
+    <string name="action_export">Ekspor</string>
+    <string name="action_save_project">Simpan Proyek</string>
+    <string name="action_save_preset">Simpan Preset</string>
+    <string name="mode_original">Asli</string>
+    <string name="mode_merdu">Merdu</string>
+    <string name="tab_preset">Preset</string>
+    <string name="tab_pitch">Nada</string>
+    <string name="tab_eq">EQ</string>
+    <string name="tab_reverb">Gema</string>
+    <string name="tab_dynamics">Dinamika</string>
+    <string name="permission_mic_title">Izin Mikrofon Diperlukan</string>
+    <string name="permission_mic_desc">Merdu Studio membutuhkan akses mikrofon untuk merekam suara dan memolesnya di studio.</string>
+    <string name="permission_mic_grant">Izinkan Mikrofon</string>
+    <string name="empty_library_title">Belum Ada Rekaman Tersimpan</string>
+    <string name="empty_library_desc">Rekam vokal atau impor file audio di tab Studio, lalu simpan agar muncul di sini.</string>
+    <string name="cd_play_pause">Putar atau jeda audio</string>
+    <string name="cd_stop">Hentikan pemutaran</string>
+    <string name="cd_record_mic">Rekam audio dari mikrofon</string>
+    <string name="cd_import_audio">Impor file audio dari perangkat</string>
+    <string name="cd_export_audio">Ekspor dan bagikan hasil audio merdu</string>
+    <string name="cd_delete_project">Hapus proyek audio</string>
+    <string name="cd_studio_banner">Ilustrasi studio rekaman vokal Merdu Studio</string>
+</resources>

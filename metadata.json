@@ -1,0 +1,6 @@
+{
+  "name": "Merdu Studio",
+  "description": "Aplikasi editing audio dan vokal menjadi merdu dengan koreksi nada, equalizer, reverb, harmoni, dan mastering studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
